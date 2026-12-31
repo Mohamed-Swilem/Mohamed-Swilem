@@ -1,10 +1,10 @@
 ![Mohamed Swilam — Data Analyst & Power BI Developer](assets/banner.svg)
 
-I turn business questions into interactive reports, with a focus on clear metrics, useful comparisons, and data quality.
+I’m a Data Analyst at Z2Data. I use Python and Power Query to collect and prepare technical data, and I build Power BI reports around business questions and measurable outcomes.
 
 My background is in commerce, with data analysis training through the Digital Egypt Pioneers Initiative (DEPI). My projects cover Power BI reporting, SQL data preparation, Excel analysis, and Tableau worksheets.
 
-[Explore all projects](https://github.com/Mohamed-Swilem/data-analytics-portfolio) · [LinkedIn](https://www.linkedin.com/in/mohamed-ahmed-7817ab176) · [Email](mailto:ma5208349@gmail.com)
+[View CV (PDF)](https://github.com/Mohamed-Swilem/data-analytics-portfolio/blob/main/resume/Mohamed-Swilam-CV.pdf) · [Explore all projects](https://github.com/Mohamed-Swilem/data-analytics-portfolio) · [LinkedIn](https://www.linkedin.com/in/mohamed-ahmed-7817ab176)
 
 ### Featured projects
 
@@ -15,12 +15,12 @@ My background is in commerce, with data analysis training through the Digital Eg
 | [Olympic History & Athlete Analytics](https://github.com/Mohamed-Swilem/olympic-history-analytics-powerbi) | Athlete participation and medal records | Power BI |
 | [Sales Orders & Revenue Analytics](https://github.com/Mohamed-Swilem/sales-performance-analytics-powerbi) | Order values, categories, territories, and date roles | Power BI |
 | [Bike Buyer Analysis](https://github.com/Mohamed-Swilem/bike-buyer-analysis-excel) | Customer segments, commute distance, and purchase behavior | Excel |
-| [Nashville Housing Data Cleaning](https://github.com/Mohamed-Swilem/nashville-housing-data-cleaning-sql) | Dates, missing addresses, parsing, and duplicate detection | SQL Server |
+| [Nashville Housing Data Cleaning](https://github.com/Mohamed-Swilem/nashville-housing-data-cleaning-sql) | Date standardization, ParcelID self-join, and duplicate detection with a CTE and `ROW_NUMBER()` | SQL Server |
 
 ### Toolkit
 
 **Business intelligence:** Power BI, DAX, Power Query, data modeling, dashboard design  
-**Data & analysis:** T-SQL, SQL Server, Excel PivotTables, data cleaning and validation  
+**Data & analysis:** SQL Server, T-SQL, Python, pandas, Excel PivotTables, data cleaning and validation  
 **Additional reporting:** Tableau worksheet analysis
 
 I am interested in Data Analyst and Power BI Developer opportunities where I can connect a business question to a well-defined metric and a clear report.
