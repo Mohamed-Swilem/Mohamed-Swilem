@@ -2,20 +2,20 @@
 
 I turn business questions into interactive reports, with a focus on clear metrics, useful comparisons, and data quality.
 
-My background is in commerce, with data analysis training through the Digital Egypt Pioneers Initiative (DEPI). My work spans sales, workforce analytics, aviation, and historical sports data.
+My background is in commerce, with data analysis training through the Digital Egypt Pioneers Initiative (DEPI). My projects cover Power BI reporting, SQL data preparation, Excel analysis, and Tableau worksheets.
 
-[Explore my portfolio](https://github.com/Mohamed-Swilem/data-analytics-portfolio) · [LinkedIn](https://www.linkedin.com/in/mohamed-ahmed-7817ab176) · [Email](mailto:ma5208349@gmail.com)
+[Explore all projects](https://github.com/Mohamed-Swilem/data-analytics-portfolio) · [LinkedIn](https://www.linkedin.com/in/mohamed-ahmed-7817ab176) · [Email](mailto:ma5208349@gmail.com)
 
-### Selected work
+### Featured projects
 
 | Project | Focus | Tools |
 |---|---|---|
-| [Flight delays & cancellations](https://github.com/Mohamed-Swilem/data-analytics-portfolio/tree/main/projects/flight-delay-analysis) | Four report pages for delays, carriers, and airports | Power BI, DAX |
-| [HR workforce & attrition](https://github.com/Mohamed-Swilem/data-analytics-portfolio/tree/main/projects/hr-workforce-analytics) | Employee segments, department attrition, and ratings | Power BI, dimensional reporting |
-| [Sales orders & revenue](https://github.com/Mohamed-Swilem/data-analytics-portfolio/tree/main/projects/sales-performance-analysis) | Order value, categories, territories, and date roles | Power BI, DAX |
-| [Olympic history](https://github.com/Mohamed-Swilem/data-analytics-portfolio/tree/main/projects/olympic-history-analysis) | Athlete participation and medal records | Power BI, interactive filtering |
-| [Superstore sales & returns](https://github.com/Mohamed-Swilem/data-analytics-portfolio/tree/main/projects/tableau-superstore-analysis) | Sales breakdowns and returned-order analysis | Tableau |
-| [SQL exploration & cleaning](https://github.com/Mohamed-Swilem/data-analytics-portfolio/tree/main/projects/nashville-housing-cleaning) | Address transformations, CTEs, and window functions | SQL Server, T-SQL |
+| [Flight Delay & Cancellation Analysis](https://github.com/Mohamed-Swilem/flight-delay-analysis-powerbi) | Delays, cancellations, airport and carrier comparisons | Power BI |
+| [HR Workforce & Attrition Analytics](https://github.com/Mohamed-Swilem/hr-workforce-analytics-powerbi) | Workforce composition, attrition, and employee ratings | Power BI |
+| [Olympic History & Athlete Analytics](https://github.com/Mohamed-Swilem/olympic-history-analytics-powerbi) | Athlete participation and medal records | Power BI |
+| [Sales Orders & Revenue Analytics](https://github.com/Mohamed-Swilem/sales-performance-analytics-powerbi) | Order values, categories, territories, and date roles | Power BI |
+| [Bike Buyer Analysis](https://github.com/Mohamed-Swilem/bike-buyer-analysis-excel) | Customer segments, commute distance, and purchase behavior | Excel |
+| [Nashville Housing Data Cleaning](https://github.com/Mohamed-Swilem/nashville-housing-data-cleaning-sql) | Dates, missing addresses, parsing, and duplicate detection | SQL Server |
 
 ### Toolkit
 
